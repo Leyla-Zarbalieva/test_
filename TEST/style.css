@@ -6,13 +6,15 @@
 body{
     background-image: url(./img/result_bg.jpg);
     background-repeat: no-repeat;
-    background-size: cover;
+   
 }
 
 .box{
     justify-content: center;
     align-items: center;
     display: flex;
+    height: 700px;
+
 }
 .login{
     position: relative;
@@ -70,10 +72,12 @@ body{
     transition: 0.5s;
     width: 378px;
     height: 46px;
+      border-radius: 5px;
 }
 
 .btn:hover{
     background-color: rgb(126, 93, 209);
+  
 }
 
 .login .group{
