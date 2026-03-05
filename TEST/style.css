@@ -1,0 +1,94 @@
+*{
+ box-sizing: border-box;
+ font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+body{
+    background-image: url(./img/result_bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.box{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.login{
+    position: relative;
+    padding: 60px;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(15px);
+    border: 1px solid white;
+    border-radius: 20px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    box-shadow: 0 25px 5opx rgba(0, 0, 0, 1);
+}
+
+.login h2{
+    position: relative;
+    width: 100%;
+    text-align: center;
+    font-size: 2.5em;
+    font-weight: 600;
+    color: rgb(92, 63, 166);
+}
+
+.login .inputBox{
+    position: relative;
+}
+
+.login .inputBox input{
+    position: relative;
+    width: 100%;
+    padding: 15px 20px;
+    outline: none;
+    font-size: 1.25 em;
+    color: rgb(92, 63, 166);
+    background: white;
+    border-radius: 5px;
+    border: none;
+    margin-bottom: 30px;
+}
+
+.login .inputBox ::placeholder{
+    color: rgb(92, 63, 166);
+}
+
+.btn{
+    position: relative;
+    border: none;
+    outline: none;
+    background-color: rgb(92, 63, 166);
+    cursor: pointer;
+    color: white;
+    font-size: 1.25em;
+    font-weight: 500;
+    transition: 0.5s;
+    width: 378px;
+    height: 46px;
+}
+
+.btn:hover{
+    background-color: rgb(126, 93, 209);
+}
+
+.login .group{
+display: flex;
+justify-content: space-between;
+padding-top: 15px;
+}
+
+.login .group a{
+font-size: 1.25em;
+color: rgb(126, 93, 209);
+font-weight: 500;
+text-decoration: none;
+}
+
+.login .group a:nth-child{
+    text-decoration: underline;
+}
